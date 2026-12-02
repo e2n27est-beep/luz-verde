@@ -4,7 +4,9 @@
   var css =
     ".mnav-btn{display:none;flex:none;width:48px;height:48px;padding:0;border:0;border-radius:14px;background:#0F1110;color:#F3F2EE;cursor:pointer;place-items:center}" +
     ".mnav-btn svg{display:block}" +
-    "@media (max-width:760px){.mnav-btn{display:grid}}" +
+    /* Fijo arriba a la izquierda, en el mismo lugar que ocupaba en el encabezado, para que no se vaya con el scroll.
+       El margen del logo reemplaza el espacio que el botón deja libre al salir del flujo. */
+    "@media (max-width:760px){.mnav-btn{display:grid;position:fixed;z-index:800;top:calc(22px + env(safe-area-inset-top,0px));left:calc(24px + env(safe-area-inset-left,0px));box-shadow:0 0 0 1.5px rgba(243,242,238,.3),0 10px 24px -12px rgba(15,17,16,.55)}.mnav-btn + a{margin-left:72px}}" +
     "#mnav{position:fixed;inset:0;z-index:900;visibility:hidden;transition:visibility 0s linear .5s}" +
     "#mnav.open{visibility:visible;transition:none}" +
     "#mnav .mnav-bg{position:absolute;inset:0;background:rgba(15,17,16,.45);opacity:0;transition:opacity .4s ease}" +
@@ -28,7 +30,9 @@
   var links = [["index.html", "Inicio"], ["nosotros.html", "Nosotros"], ["planes.html", "Planes"], ["promos.html", "Promociones"], ["contacto.html", "Contacto"]];
   var here = location.pathname.split("/").pop() || "index.html";
   var nav = links.map(function (l) {
-    return '<a href="' + l[0] + '"' + (l[0] === here ? ' aria-current="page"' : "") + ">" + l[1] + "</a>";
+    /* "Inicio" desde el menú entra directo: la intro del semáforo tapaba la pantalla (y el botón) unos 5 segundos. */
+    var href = l[0] === "index.html" ? "index.html?nointro" : l[0];
+    return '<a href="' + href + '"' + (l[0] === here ? ' aria-current="page"' : "") + ">" + l[1] + "</a>";
   }).join("");
 
   var box = document.createElement("div");
