@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planes · Luz Verde</title>
+<meta name="description" content="Luz Verde, escuela de manejo ficticia. Diseño de Estudio E2N27.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='1' width='14' height='30' rx='5' fill='%230F1110'/%3E%3Ccircle cx='16' cy='8' r='3.5' fill='%233A3F3B'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%233A3F3B'/%3E%3Ccircle cx='16' cy='24' r='3.5' fill='%233DD68C'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#F3F2EE}
+a{color:#0F1110}a:hover{color:#3B4A0E}
+@keyframes rv{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}@supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+.tab{border:0;cursor:pointer;min-height:44px;padding:0 20px;border-radius:999px;font:500 15px Inter,sans-serif;background:transparent;color:#4F5551}.tab.on{background:#0F1110;color:#F3F2EE}
+.tk{transition:transform .45s cubic-bezier(.16,1,.3,1),box-shadow .45s}.tk:hover{transform:translateY(-6px);box-shadow:0 34px 50px -32px rgba(15,17,16,.5)}.feat{background:#C9F25D!important}
+.dot{width:8px;height:8px;border-radius:50%;background:#3A3F3B;display:block}.l-rojo .d1{background:#FF5A4E}.l-ambar .d2{background:#FFB224}.l-verde .d3{background:#3DD68C}
+.t-verde{color:#127A45}.t-ambar{color:#8F5400}.t-rojo{color:#B42318}
+.go .ar{transition:transform .35s cubic-bezier(.16,1,.3,1)}.go:hover .ar{transform:rotate(-45deg)}
+.cmp th,.cmp td{padding:18px 16px;text-align:left;border-bottom:1px solid #E2E1DA;font-size:15px;vertical-align:middle}.cmp thead th{font:700 18px 'Inter Tight',sans-serif;letter-spacing:-.02em}
+@media (max-width:760px){.h1{font-size:56px!important}.h2{font-size:42px!important}.hide-m{display:none!important}}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}
+@media (max-width:640px){
+#app [style*="flex: 1"]{min-width:0!important;flex-basis:100%!important}
+#app [style*="padding: 64px 56px"],#app [style*="padding: 56px"],#app [style*="padding: 48px"],#app [style*="padding: 44px"]{padding:30px 20px!important}
+#app [style*="min-height: 640px"],#app [style*="min-height: 600px"],#app [style*="min-height: 520px"]{min-height:440px!important}
+#app dd[style*="font-size: 30px"]{font-size:20px!important}
+#app [role=timer] span[style*="font-size: 5"],#app [role=timer] span[style*="font-size: 44px"]{font-size:34px!important}
+#app p[style*="font-size: 64px"]{font-size:44px!important}
+#app h1[style*="160px"]{font-size:68px!important}
+#app [style*="border-radius: 40px"]{border-radius:28px!important}
+}</style>
+<script>if(/shot/.test(location.search))document.documentElement.classList.add('shot')</script><style>.shot .rv{animation:none!important}</style>
+</head>
+<body>
+
+<div id="app"></div>
+<script type="text/x-tpl" id="tpl">
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F1110; background: #F3F2EE; font-size: 16px; line-height: 1.55">
+<div style="max-width: 1392px; margin: 0 auto; padding: 0 24px">
+
+<header style="display: flex; align-items: center; gap: 24px; padding: 22px 0; flex-wrap: wrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto">
+<span aria-hidden="true" style="display: flex; flex-direction: column; gap: 3px; padding: 7px 6px; background: #0F1110; border-radius: 10px"><i class="dot"></i><i class="dot"></i><i class="dot" style="background: #3DD68C"></i></span>
+<span style="font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.03em; line-height: 1">Luz Verde<span style="display: block; font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #5C625E; margin-top: 4px">Escuela de manejo</span></span>
+</a>
+<nav aria-label="Principal" class="hide-m" style="display: flex; gap: 4px; font-size: 15px; font-weight: 500">
+<a href="index.html" style="text-decoration: none; padding: 10px 16px; border-radius: 999px">Inicio</a>
+<a href="planes.html" aria-current="page" style="text-decoration: none; padding: 10px 16px; border-radius: 999px; background: #C9F25D">Planes</a>
+<a href="promos.html" style="text-decoration: none; padding: 10px 16px; border-radius: 999px">Promos</a>
+<a href="nosotros.html" style="text-decoration: none; padding: 10px 16px; border-radius: 999px">Nosotros</a>
+<a href="contacto.html" style="text-decoration: none; padding: 10px 16px; border-radius: 999px">Contacto</a>
+</nav>
+<a class="go" href="contacto.html" style="display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 4px 4px 20px; background: #0F1110; color: #F3F2EE; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 15px">Reservá tu clase<span class="ar" style="width: 40px; height: 40px; border-radius: 50%; background: #C9F25D; color: #0F1110; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</header>
+
+<section style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px; padding: 72px 0 56px; border-bottom: 1px solid #CFCEC6">
+<div style="display: flex; flex-direction: column; gap: 22px; flex: 1 1 640px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5C625E">Planes · Auto y moto</p>
+<h1 class="h1" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 104px; line-height: 0.9; letter-spacing: -0.05em">Un ticket para<br><span style="font-weight: 300">cada punto de partida.</span></h1>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px; flex: 0 1 380px">
+<p style="margin: 0; font-size: 18px; color: #4A504C">Elegí según cuánto manejás hoy. Todas las clases duran 60 minutos y el semáforo te muestra los cupos.</p>
+<div role="tablist" aria-label="Filtrar por vehículo" style="display: flex; gap: 4px; padding: 5px; background: #FFFFFF; border-radius: 999px; align-self: flex-start">
+<sc-region name="tabs"><sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3"><button role="tab" aria-selected="{{ t.sel }}" class="tab {{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for></sc-region>
+</div>
+</div>
+</section>
+
+<section style="padding: 56px 0 120px">
+<p style="margin: 0 0 28px; font-size: 14px; color: #4A504C"><sc-region name="count">{{ count }}</sc-region></p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 24px">
+<sc-region name="tk"><sc-for list="{{ tickets }}" as="p" hint-placeholder-count="8">
+<article class="tk {{ p.feat }}" style="background: #FFFFFF; border-radius: 28px; display: flex; flex-direction: column">
+<div style="padding: 26px 28px 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.06em; color: #4A504C">{{ p.id }} · {{ p.vehTxt }}</span>
+<span class="t-{{ p.est }}" style="display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600"><span class="l-{{ p.est }}" style="display: flex; gap: 3px; padding: 4px 5px; border-radius: 999px; background: #0F1110"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i></span>{{ p.estTxt }}</span>
+</div>
+<h3 style="margin: 10px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 34px; line-height: 1; letter-spacing: -0.035em">{{ p.nombre }}</h3>
+<p style="margin: 0; font-size: 15px; color: #4A504C">{{ p.bajada }}</p>
+<div style="display: flex; align-items: center; gap: 12px; margin-top: 6px; font-size: 14px; font-weight: 600"><span>{{ p.desde }}</span><span style="flex: 1; border-top: 2px dashed #B9B8B0"></span><span>{{ p.hasta }}</span></div>
+</div>
+<div style="position: relative; border-top: 2px dashed #D6D5CD; margin: 0 22px"><span style="position: absolute; left: -36px; top: -13px; width: 24px; height: 24px; border-radius: 50%; background: #F3F2EE"></span><span style="position: absolute; right: -36px; top: -13px; width: 24px; height: 24px; border-radius: 50%; background: #F3F2EE"></span></div>
+<div style="padding: 22px 28px; display: flex; flex-direction: column; gap: 16px; flex: 1">
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<div><dt style="font-size: 12px; color: #4A504C">Clases</dt><dd style="margin: 2px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.03em">{{ p.clases }}</dd></div>
+<div><dt style="font-size: 12px; color: #4A504C">Duración</dt><dd style="margin: 2px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.03em">60′</dd></div>
+<div><dt style="font-size: 12px; color: #4A504C">Precio</dt><dd style="margin: 2px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 17px; padding-top: 9px">[A consultar]</dd></div>
+</dl>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px">
+<sc-for list="{{ p.incl }}" as="x" hint-placeholder-count="3"><li style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l4.5 4.5 10.5-10.5"/></svg>{{ x }}</li></sc-for>
+</ul>
+</div>
+<div style="padding: 0 28px 26px">
+<a class="go" href="contacto.html" style="display: flex; justify-content: space-between; align-items: center; min-height: 54px; padding: 5px 5px 5px 22px; background: #0F1110; color: #F3F2EE; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px">Quiero este ticket<span class="ar" style="width: 44px; height: 44px; border-radius: 50%; background: #C9F25D; color: #0F1110; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</div>
+</article>
+</sc-for></sc-region>
+</div>
+</section>
+
+<section class="rv" style="padding: 0 0 120px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+<h2 class="h2" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 72px; line-height: 0.95; letter-spacing: -0.045em">Compará<br><span style="font-weight: 300">los tickets de auto.</span></h2>
+<p style="margin: 0; font-size: 18px; color: #4A504C; max-width: 36ch">Lo que incluye cada uno, de un vistazo.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 28px; padding: 12px 20px; overflow-x: auto">
+<table class="cmp" style="width: 100%; min-width: 760px; border-collapse: collapse">
+<thead><tr><th scope="col" style="font: 500 14px Inter, sans-serif; color: #4A504C">Incluye</th><th scope="col">Primeros pasos</th><th scope="col" style="background: #C9F25D; border-radius: 14px 14px 0 0">Examen listo</th><th scope="col">Completo</th><th scope="col">Repaso</th></tr></thead>
+<tbody>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="7">
+<tr><th scope="row" style="font-weight: 500">{{ r.f }}</th>
+<sc-for list="{{ r.c }}" as="c" hint-placeholder-count="4"><td class="{{ c.hl }}" style="font-weight: 600">
+<sc-if value="{{ c.yes }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M4.5 12.5l4.5 4.5 10.5-10.5"/></svg></sc-if>
+<sc-if value="{{ c.no }}" hint-placeholder-val="{{ false }}"><span style="color: #8A8F8B" aria-label="No incluido">—</span></sc-if>
+<sc-if value="{{ c.txt }}" hint-placeholder-val="{{ false }}">{{ c.txt }}</sc-if>
+</td></sc-for>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="rv" style="background: #C9F25D; border-radius: 40px; padding: 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
+<h2 class="h2" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 64px; line-height: 0.95; letter-spacing: -0.045em">¿No sabés cuál elegir?</h2>
+<p style="margin: 0; font-size: 18px; color: #2E3A0B">Arrancá por la clase de evaluación. Vemos cómo manejás hoy y te recomendamos el ticket justo.</p>
+</div>
+<a class="go" href="contacto.html" style="display: inline-flex; align-items: center; gap: 14px; min-height: 58px; padding: 5px 5px 5px 26px; background: #0F1110; color: #F3F2EE; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 17px">Reservá tu evaluación<span class="ar" style="width: 48px; height: 48px; border-radius: 50%; background: #C9F25D; color: #0F1110; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</section>
+</div>
+
+<footer style="max-width: 1392px; margin: 0 auto; padding: 24px">
+<div class="dk" style="background: #0F1110; color: #F3F2EE; border-radius: 40px; padding: 56px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+<p style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 64px; line-height: 0.95; letter-spacing: -0.045em">Llegá al examen<br>con <span style="color: #C9F25D">luz verde.</span></p>
+<a class="go" href="contacto.html" style="display: inline-flex; align-items: center; gap: 14px; min-height: 58px; padding: 5px 5px 5px 26px; background: #C9F25D; color: #0F1110; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 17px">Reservá tu clase<span class="ar" style="width: 48px; height: 48px; border-radius: 50%; background: #0F1110; color: #C9F25D; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; padding-top: 40px; border-top: 1px solid #2C302D; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #A3A9A5">Páginas</h2><a href="index.html" style="color: #F3F2EE; text-decoration: none">Inicio</a><a href="planes.html" style="color: #F3F2EE; text-decoration: none">Planes</a><a href="promos.html" style="color: #F3F2EE; text-decoration: none">Promos</a><a href="nosotros.html" style="color: #F3F2EE; text-decoration: none">Nosotros</a><a href="contacto.html" style="color: #F3F2EE; text-decoration: none">Contacto</a></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #A3A9A5">Escribinos</h2><div><span style="display: block; font-size: 13px; color: #A3A9A5">Consultas</span><a href="mailto:hola@luzverde.demo" style="color: #F3F2EE">hola@luzverde.demo</a></div><div><span style="display: block; font-size: 13px; color: #A3A9A5">Turnos y cambios de horario</span><a href="mailto:turnos@luzverde.demo" style="color: #F3F2EE">turnos@luzverde.demo</a></div><div><span style="display: block; font-size: 13px; color: #A3A9A5">Pagos y promos</span><a href="mailto:administracion@luzverde.demo" style="color: #F3F2EE">administracion@luzverde.demo</a></div></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #A3A9A5">Visitanos</h2><div><span style="display: block; font-size: 13px; color: #A3A9A5">Sede</span>Av. Siempre Verde 1250, CABA</div><div><span style="display: block; font-size: 13px; color: #A3A9A5">Horario</span>Lun a vie 9 a 19 h · Sáb 9 a 13 h</div><div><span style="display: block; font-size: 13px; color: #A3A9A5">WhatsApp</span>+54 9 11 0000-0000</div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #A3A9A5">Seguinos</h2><a href="https://instagram.com" style="color: #F3F2EE; text-decoration: none">Instagram · @luzverde.demo</a><a href="https://tiktok.com" style="color: #F3F2EE; text-decoration: none">TikTok · @luzverde.demo</a></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 24px; padding-top: 24px; border-top: 1px solid #2C302D; font-size: 14px; color: #A3A9A5">
+<span>Luz Verde es una escuela ficticia · Diseño de Estudio E2N27</span>
+<span style="display: flex; gap: 20px"><a href="contacto.html" style="color: #A3A9A5">Privacidad</a><a href="contacto.html" style="color: #A3A9A5">Términos</a></span>
+</div>
+</div>
+</footer>
+</div>
+</script>
+<script src="engine.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { f: 'todos' }; }
+  renderVals() {
+    const PAQ = [
+      { id: 'A-01', veh: 'auto', nombre: 'Primeros pasos', clases: 4, est: 'verde', estTxt: 'Hay cupos', bajada: 'Para quien nunca manejó', desde: 'Cero', hasta: 'Calle', incl: ['Clase de evaluación', 'Control del vehículo', 'Calles tranquilas'] },
+      { id: 'A-02', veh: 'auto', nombre: 'Examen listo', clases: 10, est: 'ambar', estTxt: 'Pocos cupos', bajada: 'El camino completo al examen', desde: 'Cero', hasta: 'Registro', incl: ['Maniobras de examen', 'Simulacro final', 'Repaso antes de rendir'], feat: true },
+      { id: 'A-03', veh: 'auto', nombre: 'Completo', clases: 16, est: 'verde', estTxt: 'Hay cupos', bajada: 'Para ganar confianza sin apuro', desde: 'Cero', hasta: 'Registro', incl: ['Todo el método', 'Avenidas y rotondas', 'Dos simulacros'] },
+      { id: 'A-04', veh: 'auto', nombre: 'Repaso', clases: 3, est: 'rojo', estTxt: 'Sin cupos', bajada: 'Si ya manejás y querés afinar', desde: 'Calle', hasta: 'Registro', incl: ['Maniobras puntuales', 'Simulacro', 'Devolución escrita'] },
+      { id: 'A-05', veh: 'auto', nombre: 'Clase suelta', clases: 1, est: 'verde', estTxt: 'Hay cupos', bajada: 'Para practicar algo puntual', desde: 'Duda', hasta: 'Resuelta', incl: ['Tema a elección', 'Ruta a medida', 'Devolución al final'] },
+      { id: 'M-01', veh: 'moto', nombre: 'Moto desde cero', clases: 4, est: 'verde', estTxt: 'Hay cupos', bajada: 'Equilibrio, frenado y cambios', desde: 'Cero', hasta: 'Calle', incl: ['Casco y equipo incluidos', 'Espacio de práctica', 'Circuito de conos'] },
+      { id: 'M-02', veh: 'moto', nombre: 'Moto examen listo', clases: 8, est: 'ambar', estTxt: 'Pocos cupos', bajada: 'Práctica para el examen de moto', desde: 'Cero', hasta: 'Registro', incl: ['Circuito de examen', 'Calle con instructor', 'Simulacro final'], feat: true },
+      { id: 'M-03', veh: 'moto', nombre: 'Moto repaso', clases: 2, est: 'rojo', estTxt: 'Sin cupos', bajada: 'Si ya andás y querés rendir', desde: 'Calle', hasta: 'Registro', incl: ['Circuito de examen', 'Simulacro', 'Devolución escrita'] }
+    ];
+    const f = this.state.f;
+    const tickets = PAQ.filter((p) => f === 'todos' || p.veh === f)
+      .map((p) => ({ ...p, vehTxt: p.veh === 'moto' ? 'Moto' : 'Auto', feat: p.feat ? 'feat' : '' }));
+    const tabs = [['todos', 'Todos'], ['auto', 'Auto'], ['moto', 'Moto']].map(([k, label]) => ({
+      label, sel: String(f === k), on: f === k ? 'on' : '', pick: () => this.setState({ f: k })
+    }));
+    const Y = { yes: true }, N = { no: true }, T = (txt) => ({ txt });
+    const ROWS = [
+      ['Clases de 60 minutos', [T('4'), T('10'), T('16'), T('3')]],
+      ['Clase de evaluación', [Y, Y, Y, N]],
+      ['Control del vehículo', [Y, Y, Y, N]],
+      ['Avenidas y rotondas', [N, Y, Y, Y]],
+      ['Maniobras de examen', [N, Y, Y, Y]],
+      ['Simulacro final', [N, T('1'), T('2'), T('1')]],
+      ['Repaso antes de rendir', [N, Y, Y, N]]
+    ];
+    const rows = ROWS.map(([fName, c]) => ({ f: fName, c: c.map((x, i) => ({ yes: !!x.yes, no: !!x.no, txt: x.txt || '', hl: i === 1 ? 'feat' : '' })) }));
+    return { tabs, tickets, count: tickets.length + ' tickets disponibles', rows };
+  }
+}
+mountDC(Component, {"f": ["tabs", "tk", "count"]});
+</script>
+</body>
+</html>
